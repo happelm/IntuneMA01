@@ -1,0 +1,9 @@
+title: IntuneMA01 Lab Instructions
+description: Managing Windows devices with Microsoft Intune – two-day workshop, lab instructions
+theme: jekyll-theme-primer
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+exclude:
+  - README.md
