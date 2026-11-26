@@ -67,3 +67,5 @@ Every policy, profile, app and script you create starts with `etcX-` (for exampl
 ### Course files
 
 [Lab 0.1](Instructions/Labs/LAB_00_1_set-up-your-lab.html) copies the [Toolbox](https://github.com/happelm/IntuneMA01/tree/main/Toolbox) to `C:\Toolbox` and the [Labfiles](https://github.com/happelm/IntuneMA01/tree/main/Labfiles) to `C:\Labfiles` on CL3.
+
+[Shortcut builder](Toolbox/Builders/shortcut-builder.html) (draft) – desktop and Start menu shortcuts with icons, as a remediation that puts them back or as a Win32 app; builds the scripts in your browser.

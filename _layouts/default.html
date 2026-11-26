@@ -82,6 +82,8 @@
       <ul>
         {% assign fwb = site.pages | where_exp: "p", "p.path == 'Toolbox/Builders/firewall-rule-builder.html'" | first %}
         {% if fwb %}<li><a href="{{ fwb.url | relative_url }}"{% if fwb.url == page.url %} class="active"{% endif %}>Firewall rule builder</a></li>{% endif %}
+        {% assign scb = site.pages | where_exp: "p", "p.path == 'Toolbox/Builders/shortcut-builder.html'" | first %}
+        {% if scb %}<li><a href="{{ scb.url | relative_url }}"{% if scb.url == page.url %} class="active"{% endif %}>Shortcut builder</a></li>{% endif %}
       </ul>
       <h4>Reference</h4>
       <ul>
