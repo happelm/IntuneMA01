@@ -25,7 +25,7 @@ lab:
 
 ## Remediation
 
-3. In `Detect-LabKey.ps1` and `Remediate-LabKey.ps1` from the Labfiles, replace `etcX` with your prefix. Read both: which exit code means compliant, which one starts the remediation?
+3. Open `Detect-LabKey.ps1` and `Remediate-LabKey.ps1` from the Labfiles and read both: which exit code means compliant, which one starts the remediation?
 4. Intune admin center → Devices → Scripts and remediations → Remediations → **Create script package**: `etcX-Reg` with both scripts, assigned to `studentXdevices`, schedule **Hourly**:
 
    | Setting | Value |
@@ -35,13 +35,13 @@ lab:
    | Run script in 64-bit PowerShell | Yes |
 
 5. Do not wait for the schedule: Intune admin center → Devices → All devices → `CL3-yourname` → … → **Run remediation** → `etcX-Reg`.
-6. CL3: after a few minutes `HKLM\SOFTWARE\etcX\Lab` exists.
+6. CL3: after a few minutes `HKLM\SOFTWARE\IntuneLab` exists.
 7. Intune admin center → Remediations → `etcX-Reg` → Device status: add the columns for the detection output before and after the remediation.
 
 ### Checkpoint
 
 - [ ] `C:\TestFolder` exists on CL3, `etcX-Folder` reports success for CL3
-- [ ] `HKLM\SOFTWARE\etcX\Lab` exists on CL3
+- [ ] `HKLM\SOFTWARE\IntuneLab` exists on CL3
 - [ ] Device status of `etcX-Reg` shows **Issue fixed** with the output of both detection runs
 
 **Note:** Detection exits with `1` when the key is missing – only exit code `1` starts the remediation.

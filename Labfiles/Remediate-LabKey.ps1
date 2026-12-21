@@ -1,7 +1,6 @@
-# Lab 6.1 - remediation script of the remediation etcX-Reg
-# Replace etcX with your prefix (for example etc3) before you upload the script.
+# Lab 1.4 - remediation script of the remediation etcX-Reg
 
-$Key = 'HKLM:\SOFTWARE\etcX\Lab'
+$Key = 'HKLM:\SOFTWARE\IntuneLab'
 
 try {
     New-Item -Path $Key -Force -ErrorAction Stop | Out-Null
