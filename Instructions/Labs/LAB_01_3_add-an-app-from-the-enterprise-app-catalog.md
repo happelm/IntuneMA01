@@ -9,7 +9,7 @@ lab:
 
 **Estimated time:** 20 minutes
 
-**Goal:** Deploy a catalog app without packaging and compare it with your pipeline app.
+**Goal:** Deploy a catalog app without packaging and see what the catalog manages for you.
 
 1. Intune admin center → Apps → All apps → Create → **Enterprise App Catalog app**.
 2. Search the catalog and pick an app. Go through **Select app** and **Configuration**. On **Updates** → Update method, read both options and select **Automatically update**:
@@ -20,9 +20,9 @@ lab:
    | **Update with supersedence** | Custom settings stay possible, but every new version is a new app with guided supersedence. |
 
    The choice is one-time for this app – a different choice means a new app. Name the app `etcX-<app>`.
-3. Go through the app wizard (subtitle **Windows auto-update catalog app**). **Program** shows only install behavior and device restart behavior – no install or uninstall command. **Requirements** and **Detection rules** are greyed out: the catalog manages them. Compare with your 7-Zip app from Lab 1.2, where you set all of them yourself.
+3. Go through the app wizard (subtitle **Windows auto-update catalog app**). **Program** shows only install behavior and device restart behavior – no install or uninstall command. **Requirements** and **Detection rules** are greyed out: the catalog manages them.
 4. Assign it **Required** to `studentXdevices`. With **Automatically update**, the assignment offers only **Required** – **Available for enrolled devices** is not there.
-5. Sync CL3 and compare the install status with your 7-Zip app from Lab 1.2.
+5. Sync CL3 and check the install status of the app for CL3.
 
 ### Checkpoint
 

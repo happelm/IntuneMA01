@@ -25,13 +25,19 @@ lab:
    Get-WindowsAutopilotInfoCommunity -Online
    ```
 
-3. Sign in with `etcX` and accept the permission request for Microsoft Graph PowerShell if it appears. Wait for **1 device imported** (one to four minutes). If the sign-in times out, run the last command again.
-4. Close PowerShell and **Turn off** CL4 in Hyper-V Manager. It stays in OOBE.
+3. Sign in with `etcX` and accept the permission request for Microsoft Graph PowerShell if it appears. If Windows offers to register the device or let your organization manage it, select **No, sign in to this app only** – a registered device makes the Entra join in Autopilot fail later. Wait for **1 device imported** (one to four minutes). If the sign-in times out, run the last command again.
+4. Read the serial number of CL4 in the same PowerShell window:
+
+   ```powershell
+   (Get-CimInstance -ClassName Win32_BIOS).SerialNumber
+   ```
+
+5. Intune admin center → Devices → Enrollment → Windows → Windows Autopilot → **Devices**: refresh until the device with this serial number shows up (manufacturer Microsoft Corporation, model Virtual Machine) – several CL4 VMs of the class are listed. Open it, set **Device name** to `CL4-yourname` and save.
+6. Close PowerShell and **Turn off** CL4 in Hyper-V Manager. It stays in OOBE.
 
 ## Prepare the profile
 
-5. Intune admin center → Devices → Enrollment → Windows → Windows Autopilot → **Devices**: refresh until CL4 shows up (manufacturer Microsoft Corporation, model Virtual Machine). Several CL4 VMs of the class show up here – find yours by its serial number (CL4 PowerShell: `(Get-CimInstance Win32_BIOS).SerialNumber`, or ask your neighbor to check theirs). Open it, set **Device name** to `CL4-yourname` and save.
-6. Windows Autopilot → **Deployment profiles** → Create profile → Windows PC, name `etcX-Autopilot`:
+7. Windows Autopilot → **Deployment profiles** → Create profile → Windows PC, name `etcX-Autopilot`:
 
    | Setting | Value |
    |---|---|
@@ -48,9 +54,9 @@ lab:
    | Apply device name template | No |
 
    Don't assign it yet.
-7. Entra admin center → Devices: the Autopilot object of CL4 (name = serial number, Microsoft Entra joined, no MDM) already exists. Groups → `studentXdevices` → Members: add this device object.
-8. `etcX-Autopilot` → Assignments → include `studentXdevices`. In Windows Autopilot → Devices, wait until the profile status of CL4 changes from **Not assigned** to **Assigned** (about 5 minutes). **Sync** doesn't speed this up.
-9. Devices → Enrollment → Windows → **Enrollment Status Page** → Create: profile `etcX-ESP`, assigned to `studentXdevices`:
+8. Entra admin center → Devices: the Autopilot object of CL4 (name = serial number, Microsoft Entra joined, no MDM) already exists. Groups → `studentXdevices` → Members: add this device object.
+9. `etcX-Autopilot` → Assignments → include `studentXdevices`. In Windows Autopilot → Devices, wait until the profile status of CL4 changes from **Not assigned** to **Assigned** (about 5 minutes). **Sync** doesn't speed this up.
+10. Devices → Enrollment → Windows → **Enrollment Status Page** → Create: profile `etcX-ESP`, assigned to `studentXdevices`:
 
    | Setting | Value |
    |---|---|
@@ -61,9 +67,9 @@ lab:
 
 ## Deploy CL4
 
-10. When the profile is **Assigned**, start CL4. Sign in as `etcX` and follow the Enrollment Status Page: device preparation, device setup, account setup. Set up the Windows Hello PIN when Windows asks for it (console session, not enhanced session – see [Lab 0.1](LAB_00_1_set-up-your-lab.html)).
-11. CL4: run `hostname` and check that the Intune Management Extension is in `C:\Program Files (x86)\Microsoft Intune Management Extension`.
-12. Intune admin center → Devices → Monitor → **Windows Autopilot deployments**: find the deployment of CL4 and read its phases and duration.
+11. When the profile is **Assigned**, start CL4. Sign in as `etcX` and follow the Enrollment Status Page: device preparation, device setup, account setup. Set up the Windows Hello PIN when Windows asks for it (console session, not enhanced session – see [Lab 0.1](LAB_00_1_set-up-your-lab.html)).
+12. CL4: run `hostname` and check that the Intune Management Extension is in `C:\Program Files (x86)\Microsoft Intune Management Extension`.
+13. Intune admin center → Devices → Monitor → **Windows Autopilot deployments**: find the deployment of CL4 and read its phases and duration.
 
 ### Checkpoint
 

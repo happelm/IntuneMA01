@@ -1,11 +1,11 @@
 ---
-title: 'Lab 1.4 – Add a Microsoft Store app'
+title: 'Lab 1.2 – Add a Microsoft Store app'
 lab:
-    title: 'Lab 1.4 – Add a Microsoft Store app'
+    title: 'Lab 1.2 – Add a Microsoft Store app'
     module: 'Day 1 – Lifecycle, apps, scripts'
 ---
 
-# Lab 1.4 – Add a Microsoft Store app
+# Lab 1.2 – Add a Microsoft Store app
 
 **Estimated time:** 15 minutes
 

@@ -6,16 +6,15 @@ Lab instructions for a two-day workshop: deploy and offboard devices, ship apps 
 
 ### Day 1 – Lifecycle, apps, scripts
 
-Windows Autopilot, offboarding actions, Win32 and Microsoft Store apps, the Enterprise App Catalog, platform scripts and remediations.
+Windows Autopilot, offboarding actions, Microsoft Store apps, the Enterprise App Catalog, platform scripts and remediations.
 
 | Lab | Title | Time |
 |---|---|---|
 | 0.1 | [Set up your lab](Instructions/Labs/LAB_00_1_set-up-your-lab.md) | 20 min |
 | 1.1 | [Deploy CL4 with Windows Autopilot](Instructions/Labs/LAB_01_1_deploy-cl4-with-windows-autopilot.md) (draft) | 75 min |
-| 1.2 | [Build a Win32 app with the pipeline](Instructions/Labs/LAB_01_2_build-a-win32-app-with-the-pipeline.md) | 40 min |
+| 1.2 | [Add a Microsoft Store app](Instructions/Labs/LAB_01_2_add-a-microsoft-store-app.md) (draft) | 15 min |
 | 1.3 | [Add an app from the Enterprise App Catalog](Instructions/Labs/LAB_01_3_add-an-app-from-the-enterprise-app-catalog.md) | 20 min |
-| 1.4 | [Add a Microsoft Store app](Instructions/Labs/LAB_01_4_add-a-microsoft-store-app.md) (draft) | 15 min |
-| 1.5 | [Trace a platform script and a remediation](Instructions/Labs/LAB_01_5_trace-a-platform-script-and-a-remediation.md) | 40 min |
+| 1.4 | [Deploy a platform script and a remediation](Instructions/Labs/LAB_01_4_deploy-a-platform-script-and-a-remediation.md) | 25 min |
 
 ### Day 2 – Update, configure, protect, check
 
@@ -24,9 +23,9 @@ Update rings, pause and expedite, configuration profiles and Microsoft Edge, end
 | Lab | Title | Time |
 |---|---|---|
 | 2.1 | [Manage Windows updates](Instructions/Labs/LAB_02_1_manage-windows-updates.md) (draft) | 45 min |
-| 2.2 | [Trace a policy to the registry](Instructions/Labs/LAB_02_2_trace-a-policy-to-the-registry.md) | 30 min |
+| 2.2 | [Trace a policy to the registry](Instructions/Labs/LAB_02_2_trace-a-policy-to-the-registry.md) | 20 min |
 | 2.3 | [Configure Microsoft Edge](Instructions/Labs/LAB_02_3_configure-microsoft-edge.md) (draft) | 20 min |
-| 2.4 | [Endpoint security policies](Instructions/Labs/LAB_02_4_endpoint-security-policies.md) | 50 min |
+| 2.4 | [Endpoint security policies](Instructions/Labs/LAB_02_4_endpoint-security-policies.md) | 35 min |
 | 2.5 | [Trace a compliance block](Instructions/Labs/LAB_02_5_trace-a-compliance-block.md) | 30 min |
 | 2.6 | [Offboard CL4 with retire and wipe](Instructions/Labs/LAB_02_6_offboard-cl4-with-retire-and-wipe.md) (draft) | 25 min |
 
